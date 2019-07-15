@@ -1,4 +1,4 @@
-## in der Elektrotechnik
+## Typische Struktur (in der Elektrotechnik)
 
 * Aufgabenstellung
 * Sperrvermerk
