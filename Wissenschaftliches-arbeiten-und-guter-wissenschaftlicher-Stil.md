@@ -1,5 +1,3 @@
-# Wissenschaftliches arbeiten und guter wissenschaftlicher Stil
-
 In diesem Dokument sammle ich die häufigsten Fehler, die mir bei wissenschaftlichen Arbeiten unter die Nase kommen und leite daraus Tipps und Regeln ab. Damit soll dieses Dokument dem Leser helfen, nicht selbst in die schlimmsten Fallen zu tappen. Ich empfehle für das Anfertigen wissenschaftlicher Arbeiten die Verwendung von Latex.
 
 ## Typische Fehler
@@ -7,8 +5,6 @@ In diesem Dokument sammle ich die häufigsten Fehler, die mir bei wissenschaftli
 - Leider neigen viele Menschen zu sehr langen Sätzen. Dabei verliert sich gelegentlich der Sinn der Aussage oder man verliert den Leser. Die Themen, die wir in der Wissenschaft behandeln sind kompliziert genug. Daher sollte man so einfach wie möglich schreiben.
 - Bilder werden nicht mit einem Satz eingeleitet und darunter fest eingefügt. Stattdessen sollte man Latex das Setzen des Bilds überlassen und das Bild in einem Absatz erwähnen und beschreiben.
     - Bilderwähnungen gehören nicht in Klammern. Bilder sind wichtig und verdienen es vollständig in Sätze mit eingebaut zu werden.
-
-
 
 
 ## Allgemeine Tipps und Regeln:
@@ -46,8 +42,3 @@ In diesem Dokument sammle ich die häufigsten Fehler, die mir bei wissenschaftli
 13. **Beispiele erfordern Belege**
     - Beispiele sind besonders wirkungsvoll, wenn man für jedes Beispiel eine eigene Quelle vorweisen kann. (außerdem kann man so schnell viel gute Literatur in die Arbeit bekommen)
 
-
-# Arbeitsgruppe Laser- und Plasmatechnik
-
-- **Vorsicht [!] :** Wir unterscheiden in unserer Arbeitsgruppe zwischen Gleichgewichts- und Nichtgleichgewichtsplasmen. Die Begriffe thermische und nicht thermische Plasmen sind teils sehr verwirrend und ungenau, daher verwenden wir sie nicht. So ist die Bogenentladung zwar heiß, kann aber nicht zu den Gleichgewichtsplasmen gezählt werden. Das sollte man gut unterscheiden können.
-- Die Paschenkurve ist ein wichtiger Graf, der viel zum Verständnis von Plasmaentladungen beiträgt. Diese sollte man gut verstanden haben und erklären können.
