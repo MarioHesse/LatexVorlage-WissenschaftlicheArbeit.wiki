@@ -1,6 +1,3 @@
-# Latex: Probleme und Lösungen
-
-
 ## Dokumentenklasse
 
 * Als Dokumentenklasse empfielt sich `scrartcl`. Dabei handelt es sich um eine Dokumentenklasse für Paper, welche speziell für das Deutsche optimiert ist.
