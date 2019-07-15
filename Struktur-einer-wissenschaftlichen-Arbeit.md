@@ -1,4 +1,4 @@
-## Struktur einer wissenschaftlichen Arbeit (in der Elektrotechnik)
+## in der Elektrotechnik
 
 * Aufgabenstellung
 * Sperrvermerk
