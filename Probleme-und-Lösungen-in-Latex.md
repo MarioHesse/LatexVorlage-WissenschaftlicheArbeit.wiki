@@ -119,34 +119,34 @@ Möchte man den Code auch mit Farbe highlighten, muss man einen eigenen Listing 
 \documentclass{article}
 \usepackage[utf8]{inputenc}
 
-\usepackage{listings}									% Paket für das Einbinden von Code
-\usepackage{xcolor}										% Farbpaket
+\usepackage{listings}				% Paket für das Einbinden von Code
+\usepackage{xcolor}				% Farbpaket
 
-\definecolor{codegreen}{rgb}{0,0.6,0}					% Farbe "codegreen" wird definiert
-\definecolor{codegray}{rgb}{0.5,0.5,0.5}				% Farbe "codegrey" wird definiert
-\definecolor{codepurple}{rgb}{0.58,0,0.82}				% Farbe "codepurple" wird definiert
-\definecolor{backcolour}{rgb}{0.95,0.95,0.92}			% Farbe "backcolour" wird definiert
+\definecolor{codegreen}{rgb}{0,0.6,0}		% Farbe "codegreen" wird definiert
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}	% Farbe "codegrey" wird definiert
+\definecolor{codepurple}{rgb}{0.58,0,0.82}	% Farbe "codepurple" wird definiert
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}	% Farbe "backcolour" wird definiert
 
-\lstdefinestyle{mystyle}{								% Definition eines eigenen Listing Styles
-	backgroundcolor=\color{backcolour},   				% Hintergrundfarbe
-	commentstyle=\color{codegreen},						% Kommentare
-	keywordstyle=\color{magenta},						% Schlüsselwörter
-	numberstyle=\tiny\color{codegray},					% Zeilennummer
-	stringstyle=\color{codepurple},						% Zeichenketten
-	basicstyle=\ttfamily\footnotesize,					% Normale Schrift
-	breakatwhitespace=true,         					% Umbrechen an Leerzeichen?
-	breaklines=true,                 					% Umbrechen des Text?
-	captionpos=b,                    					% Position der Beschriftung (b=bottom, t=top)
-	keepspaces=true,                 					% Leerzeichen behalten?
-	numbers=left,                    					% Seite der Zeilennummern (l=left, r=right)
-	numbersep=5pt,                  					% Abstand der Zeilennummern vom Code
-	showspaces=false,                					% Leerzeichen anzeigen?
-	showstringspaces=false,								% Leerzeichen in Zeichenketten anzeigen?
-	showtabs=false,                  					% Tabs anzeigen?
-	tabsize=2											% Tab Länge in Leerzeichen
+\lstdefinestyle{mystyle}{			% Definition eines eigenen Listing Styles
+	backgroundcolor=\color{backcolour},   	% Hintergrundfarbe
+	commentstyle=\color{codegreen},		% Kommentare
+	keywordstyle=\color{magenta},		% Schlüsselwörter
+	numberstyle=\tiny\color{codegray},	% Zeilennummer
+	stringstyle=\color{codepurple},		% Zeichenketten
+	basicstyle=\ttfamily\footnotesize,	% Normale Schrift
+	breakatwhitespace=true,         	% Umbrechen an Leerzeichen?
+	breaklines=true,                 	% Umbrechen des Text?
+	captionpos=b,                    	% Position der Beschriftung (b=bottom, t=top)
+	keepspaces=true,                 	% Leerzeichen behalten?
+	numbers=left,                    	% Seite der Zeilennummern (l=left, r=right)
+	numbersep=5pt,                  	% Abstand der Zeilennummern vom Code
+	showspaces=false,                	% Leerzeichen anzeigen?
+	showstringspaces=false,			% Leerzeichen in Zeichenketten anzeigen?
+	showtabs=false,                  	% Tabs anzeigen?
+	tabsize=2				% Tab Länge in Leerzeichen
 }
 
-\lstset{style=mystyle}
+\lstset{style=mystyle}				% Listing Style "mystyle" auswählen
 
 \begin{document}
 
