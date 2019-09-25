@@ -47,7 +47,7 @@
 
 ### Bilder
 
-```{.tex}
+```latex
 \begin{figre}[htbp]
 % Starte Bildgleitumgebung
     \centering                                                          % Gleitumgebung zentriert ausrichten
@@ -64,7 +64,7 @@
 
 ### Tabellen
 
-```{.tex}
+```latex
 \begin{table}[htbp]                                                    % Starte Tabellengleitumgebung
 	\centering                                                         % Gleitumgebung zentriert ausrichten
 	\caption{Titel der Tabelle}                                        % Titel der Tabelle
@@ -88,7 +88,7 @@
 
 * der `\cdot` Operator kann helfen Formeln etwas schöner darzustellen: 
     * Beispiel:
-```{.tex}
+```latex
 $\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$
 ```
 $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
@@ -102,7 +102,7 @@ $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 
 Möchte man in Latex Code einbetten kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
 
-```tex
+```latex
 \documentclass{article}
 \usepackage[utf8]{inputenc}
 
@@ -126,7 +126,7 @@ int main()
 
 Möchte man den Code auch mit Farbe highlighten, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Auserdem benötigt man zusätzlich das Paket `xcolor`.
 
-```tex
+```latex
 \documentclass{article}
 \usepackage[utf8]{inputenc}
 
@@ -182,7 +182,7 @@ int main()
 
 Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Code" überschreiben. Das macht man am besten gleich nach dem einbinden des Listing Pakets.
 
-```tex
+```latex
 \usepackage{listings}									% Paket für das Einbinden von Code
 \renewcommand{\lstlistingname}{Code}    % Caption von "Listening" auf "Code" ändern
 ```
@@ -194,7 +194,8 @@ Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\
 * Schusterjungen wissen nicht wo sie hin gehen. -> Absätze die am Ende einer Seite mit nur einer Zeile anfangen.
 * Hurenkinder wissen nicht wo sie herkommen -> Absätze die am Anfang einer Seite mit einer Zeile enden.
 * Beides kann man in Latex mit folgender Zeile im Header unterdrücken
-```{.tex}
+
+```latex
 \usepackage[defaultlines=4,all]{nowidow}				% Schusterjungen und Hurenkinder werden ausgeschlossen
 ```
 
