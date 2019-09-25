@@ -65,19 +65,19 @@
 ### Tabellen
 
 ```latex
-\begin{table}[htbp]                                                    % Starte Tabellengleitumgebung
-	\centering                                                         % Gleitumgebung zentriert ausrichten
-	\caption{Titel der Tabelle}                                        % Titel der Tabelle
-	\label{tab:LinkZurTabelle}                                         % Link zur Tabelle \ref{tab:LinkZurTabelle}
-	\begin{tabular}{|l|l|}                                             % Starte Tabelle: Zwei Spalten mit Vertikalen Strichen (Links, Mitte, Rechts); beide linksbündig
-		\hline                                                         % Horizontale Linie
-		\textbf{Kopf 1}   & \textbf{Kopf 2} \\                         % Kopfzeile mit fetter Schrift
-        \hline                                                         % Horizontale Linie
-		Inhalt 1          & Inhalt 2        \\                         % Erste Zeile        
-		Inhalt 3          & Inhalt 4        \\                         % Zweite Zeile
-	\end{tabular}                                                      % Ende Tabelle
+\begin{table}[htbp]                         % Starte Tabellengleitumgebung
+	\centering                          % Gleitumgebung zentriert ausrichten
+	\caption{Titel der Tabelle}         % Titel der Tabelle
+	\label{tab:LinkZurTabelle}          % Link zur Tabelle \ref{tab:LinkZurTabelle}
+	\begin{tabular}{|l|l|}              % Starte Tabelle: Zwei Spalten mit Vertikalen Strichen (Links, Mitte, Rechts); beide linksbündig
+		\hline                                   % Horizontale Linie
+		\textbf{Kopf 1}   & \textbf{Kopf 2} \\   % Kopfzeile mit fetter Schrift
+        \hline                                           % Horizontale Linie
+		Inhalt 1          & Inhalt 2        \\   % Erste Zeile        
+		Inhalt 3          & Inhalt 4        \\   % Zweite Zeile
+	\end{tabular}                                    % Ende Tabelle
 	{\footnotesize Quelle: \glqq Ursprünglicher Titel\grqq{} von Quelle}   % Quellenangabe
-\end{table}                                                            % Ende Tabellengleitumgebung
+\end{table}                                 % Ende Tabellengleitumgebung
 ```
 
 * Superscript in Tabellen schneidet eine Tabellenlinie 
@@ -92,10 +92,10 @@
 Möchte man in Latex Code einbetten kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
 
 ```latex
-\documentclass{article}
+\documentclass[12pt,a4paper,parskip]{scrartcl}
 \usepackage[utf8]{inputenc}
 
-\usepackage{listings}									% Paket für das Einbinden von Code
+\usepackage{listings}			% Paket für das Einbinden von Code
 
 \begin{document}
 
@@ -116,7 +116,7 @@ int main()
 Möchte man den Code auch mit Farbe highlighten, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Auserdem benötigt man zusätzlich das Paket `xcolor`.
 
 ```latex
-\documentclass{article}
+\documentclass[12pt,a4paper,parskip]{scrartcl}
 \usepackage[utf8]{inputenc}
 
 \usepackage{listings}				% Paket für das Einbinden von Code
@@ -172,7 +172,7 @@ int main()
 Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Code" überschreiben. Das macht man am besten gleich nach dem einbinden des Listing Pakets.
 
 ```latex
-\usepackage{listings}									% Paket für das Einbinden von Code
+\usepackage{listings}			% Paket für das Einbinden von Code
 \renewcommand{\lstlistingname}{Code}    % Caption von "Listening" auf "Code" ändern
 ```
 
@@ -195,7 +195,7 @@ $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 * Beides kann man in Latex mit folgender Zeile im Header unterdrücken
 
 ```latex
-\usepackage[defaultlines=4,all]{nowidow}				% Schusterjungen und Hurenkinder werden ausgeschlossen
+\usepackage[defaultlines=4,all]{nowidow} % Schusterjungen und Hurenkinder werden ausgeschlossen
 ```
 
 
