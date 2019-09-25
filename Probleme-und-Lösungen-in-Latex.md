@@ -96,9 +96,9 @@ $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 
 
 
-## Code (Listing)
+### Code (Listing)
 
-### Code einbetten
+#### Code einbetten
 
 Möchte man in Latex Code einbetten kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
 
@@ -122,7 +122,7 @@ int main()
 \end{lstlisting}
 ```
 
-### Code Highlighting
+#### Code Highlighting
 
 Möchte man den Code auch mit Farbe highlighten, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Auserdem benötigt man zusätzlich das Paket `xcolor`.
 
@@ -178,7 +178,7 @@ int main()
 ```
 
 
-### Caption soll "Code" statt "Listing" anzeigen
+#### Caption soll "Code" statt "Listing" anzeigen
 
 Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Code" überschreiben. Das macht man am besten gleich nach dem einbinden des Listing Pakets.
 
