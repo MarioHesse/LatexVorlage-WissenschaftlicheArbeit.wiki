@@ -95,7 +95,102 @@ $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 
 
 
+
+## Code (Listing)
+
+### Code einbetten
+
+Möchte man in Latex Code einbetten kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
+
+```tex
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\usepackage{listings}									% Paket für das Einbinden von Code
+
+\begin{document}
+
+\begin{lstlisting}[language=c, caption=C Beispiel]
+#include <stdio.h>
+
+int main()
+{
+	printf("hello world!");
+	
+	return 0;
+}
+\end{lstlisting}
+```
+
+### Code Highlighting
+
+Möchte man den Code auch mit Farbe highlighten, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Auserdem benötigt man zusätzlich das Paket `xcolor`.
+
+```tex
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\usepackage{listings}									% Paket für das Einbinden von Code
+\usepackage{xcolor}										% Farbpaket
+
+\definecolor{codegreen}{rgb}{0,0.6,0}					% Farbe "codegreen" wird definiert
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}				% Farbe "codegrey" wird definiert
+\definecolor{codepurple}{rgb}{0.58,0,0.82}				% Farbe "codepurple" wird definiert
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}			% Farbe "backcolour" wird definiert
+
+\lstdefinestyle{mystyle}{								% Definition eines eigenen Listing Styles
+	backgroundcolor=\color{backcolour},   				% Hintergrundfarbe
+	commentstyle=\color{codegreen},						% Kommentare
+	keywordstyle=\color{magenta},						% Schlüsselwörter
+	numberstyle=\tiny\color{codegray},					% Zeilennummer
+	stringstyle=\color{codepurple},						% Zeichenketten
+	basicstyle=\ttfamily\footnotesize,					% Normale Schrift
+	breakatwhitespace=true,         					% Umbrechen an Leerzeichen?
+	breaklines=true,                 					% Umbrechen des Text?
+	captionpos=b,                    					% Position der Beschriftung (b=bottom, t=top)
+	keepspaces=true,                 					% Leerzeichen behalten?
+	numbers=left,                    					% Seite der Zeilennummern (l=left, r=right)
+	numbersep=5pt,                  					% Abstand der Zeilennummern vom Code
+	showspaces=false,                					% Leerzeichen anzeigen?
+	showstringspaces=false,								% Leerzeichen in Zeichenketten anzeigen?
+	showtabs=false,                  					% Tabs anzeigen?
+	tabsize=2											% Tab Länge in Leerzeichen
+}
+
+\lstset{style=mystyle}
+
+\begin{document}
+
+
+\begin{lstlisting}[language=c, caption=C Beispiel]
+#include <stdio.h>
+
+int main()
+{
+	printf("hello world!");
+	
+	return 0;
+}
+\end{lstlisting}
+
+
+\end{document}
+```
+
+
+### Caption soll "Code" statt "Listing" anzeigen
+
+Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Code" überschreiben. Das macht man am besten gleich nach dem einbinden des Listing Pakets.
+
+```tex
+\usepackage{listings}									% Paket für das Einbinden von Code
+\renewcommand{\lstlistingname}{Code}    % Caption von "Listening" auf "Code" ändern
+```
+
+
+
 ## Schusterjungen und Hurenkinder
+
 * Schusterjungen wissen nicht wo sie hin gehen. -> Absätze die am Ende einer Seite mit nur einer Zeile anfangen.
 * Hurenkinder wissen nicht wo sie herkommen -> Absätze die am Anfang einer Seite mit einer Zeile enden.
 * Beides kann man in Latex mit folgender Zeile im Header unterdrücken
