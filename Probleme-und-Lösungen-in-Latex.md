@@ -27,7 +27,7 @@
 ## Itemize
 
 * Zeilenabstand einstellen: Mit den folgenden Zeilen im Header kann der Zeilenabstand von itemize Umgebungen auf einen vernünftigen Wert eingestellt werden.
-```{.tex}
+```latex
 \usepackage{enumitem}
 \setitemize{noitemsep,topsep=0pt,parsep=0pt,partopsep=0pt}
 ```
