@@ -84,17 +84,6 @@
     * füge am Ende der ersten Zeile folgenden Befehl ein: `\rule{0pt}{2.6ex}`
 
 
-## Formeln
-
-* der `\cdot` Operator kann helfen Formeln etwas schöner darzustellen: 
-    * Beispiel:
-```latex
-$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$
-```
-$$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
-
-
-
 
 ### Code (Listing)
 
@@ -186,6 +175,16 @@ Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\
 \usepackage{listings}									% Paket für das Einbinden von Code
 \renewcommand{\lstlistingname}{Code}    % Caption von "Listening" auf "Code" ändern
 ```
+
+
+## Formeln
+
+* der `\cdot` Operator kann helfen Formeln etwas schöner darzustellen: 
+    * Beispiel:
+```latex
+$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$
+```
+$$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 
 
 
