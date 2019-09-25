@@ -85,11 +85,11 @@
 
 
 
-### Code (Listing)
+### Quelltext / Code (Listing)
 
-#### Code einbetten
+#### Quelltext einbetten
 
-Möchte man in Latex Code einbetten kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
+Möchte man in Latex Quelltext einbetten kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
 
 ```latex
 \documentclass[12pt,a4paper,parskip]{scrartcl}
@@ -111,9 +111,9 @@ int main()
 \end{lstlisting}
 ```
 
-#### Code Highlighting
+#### Quelltext Highlighting
 
-Möchte man den Code auch mit Farbe highlighten, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Auserdem benötigt man zusätzlich das Paket `xcolor`.
+Möchte man den Quelltext auch mit Farbe highlighten, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Auserdem benötigt man zusätzlich das Paket `xcolor`.
 
 ```latex
 \documentclass[12pt,a4paper,parskip]{scrartcl}
@@ -167,13 +167,13 @@ int main()
 ```
 
 
-#### Caption soll "Code" statt "Listing" anzeigen
+#### Caption soll "Quelltext" statt "Listing" anzeigen
 
-Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Code" überschreiben. Das macht man am besten gleich nach dem einbinden des Listing Pakets.
+Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Quelltext" überschreiben. Das macht man am besten gleich nach dem einbinden des Listing Pakets.
 
 ```latex
 \usepackage{listings}			% Paket für das Einbinden von Code
-\renewcommand{\lstlistingname}{Code}    % Caption von "Listening" auf "Code" ändern
+\renewcommand{\lstlistingname}{Quelltext}    % Caption von "Listening" auf "Code" ändern
 ```
 
 
