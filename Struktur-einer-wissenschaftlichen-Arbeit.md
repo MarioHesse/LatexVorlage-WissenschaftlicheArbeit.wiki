@@ -12,7 +12,7 @@
 * Symbolverzeichnis
 * 1 Einleitung
     * 1.1 Motivation - Warum ist diese Arbeit notwendig? Welches Problem besteht?
-    * 1.2 Beschreibung der Ausgangssituation - Welche Situation habe ich an der Arbeitsstelle vorgefunden? Welche Dinge stehen mir zur verfügung
+    * 1.2 Beschreibung der Ausgangssituation - Welche Situation habe ich an der Arbeitsstelle vorgefunden? Welche Dinge stehen mir zur Verfügung
     * 1.3 Zielstellung
 * 2 Grundlagen
     * 2.1 Plasma
@@ -68,11 +68,11 @@ Falls die Arbeit Firmengeheimnisse enthält, kann ein Sperrvermerk dafür sorgen
 
 ### Danksagung
 
-Bei der Entstehung einer wissenschaftlichen Arbeit sind viel Menschen beteiligt. Daher kann man sich an dieser Stelle bei allen Leuten bedanken, die zum gelingen der Arbeit geholfen haben. Das gilt sowohl fachlich durch Wissensvermittlung und praktische Anleitung, als auch sozial durch die Unterstützung des Partners, der WG oder der Familie. Wenn man es unbedingt möchte, kann man an dieser Stelle auch seinem Goldhamster danken, man sollte aber bedenken, dass dieses Werk noch viele Jahre für viele Menschen zugänglich sein wird. Daher sollte man nicht zu skurril werden.
+Bei der Entstehung einer wissenschaftlichen Arbeit sind viel Menschen beteiligt. Daher kann man sich an dieser Stelle bei allen Leuten bedanken, die am Gelingen der Arbeit ihren Anteil hatten. Das gilt sowohl fachlich durch Wissensvermittlung und praktische Anleitung, als auch sozial durch die Unterstützung des Partners bzw. der Partnerin, der WG oder der Familie. Wenn man es unbedingt möchte, kann man an dieser Stelle auch seinem Goldhamster danken, man sollte aber bedenken, dass dieses Werk noch viele Jahre für die Menschheit zugänglich sein wird. Daher sollte man nicht zu skurril werden.
 
 ### Kurzfassung / Abstract
 
-In Kurzfassung und Abstract befindet sich exakt derselbe Text. Die Kurzfassung wird in deutscher Sprache verfasst, das Abstract hingegen in Englisch. In der Wissenschaft wird der Begriff *Abstract* wesentlich häufiger verwendet, als der Begriff *Kurzfassung*
+In Kurzfassung und Abstract befindet sich exakt derselbe Text. Die Kurzfassung wird in deutscher Sprache verfasst, das Abstract hingegen in Englisch. In der Wissenschaft wird der Begriff *Abstract* wesentlich häufiger verwendet, als der Begriff *Kurzfassung*.
 
 Im Abstract wird die wissenschaftliche Arbeit in 3-4 Sätzen zusammengefasst. In wissenschaftlichen Suchmaschinen entscheiden Wissenschaftler anhand des Titels und des Abstracts, ob sie eine Arbeit lesen oder nicht. Hier heißt es: kurz, knackig und prägnant. 
 
@@ -94,7 +94,7 @@ Im Tabellenverzeichnis stehen die Nummern und Namen all ihrer Tabellen mit der S
 
 ### Glossar
 
-Im Glossar stehen alle besonderen Fachwörter dies Sie verwenden mit einer zugehörigen Definition. Das Glossar hat eine besondere Wichtigkeit, weil Sie hier explizit klar machen können, von was Sie sprechen, wenn sie bestimmte Begriffe verwenden. Das ist insbesondere dann wichtig, wenn die Begriffe aus der Fachsprache stammen oder wenn sie in verschiedenen Disziplinen verschiedene Bedeutungen haben. 
+Im Glossar stehen alle besonderen Fachwörter dies Sie verwenden mit einer zugehörigen Definition. Das Glossar hat eine besondere Wichtigkeit, weil Sie hier explizit klarmachen können, von was Sie sprechen, wenn sie bestimmte Begriffe verwenden. Das ist insbesondere dann wichtig, wenn die Begriffe aus der Fachsprache stammen oder wenn sie in verschiedenen Disziplinen verschiedene Bedeutungen haben. 
 
 ### Abkürzungsverzeichnis
 
@@ -127,9 +127,9 @@ Was ist das Ziel meiner Arbeit? Welches Problem soll gelöst werden?
 
 ### 2 Grundlagen
 
-Die Grundlagen stehen in einer wissenschaftlichen Arbeit am Anfang. Das liegt daran, dass hier alles steht, was notwendig ist um die nachfolgenden Ausführungen der wissenschaftlichen Arbeit zu begreifen. Stellen Sie sich vor, ihre Großmutter müsste dazu in der Lage sein ihre Arbeit grundlegend zu verstehen. Hier müssen Sie ihr alle Grundlagen erklären, die dazu notwendig sind.
+Die Grundlagen stehen in einer wissenschaftlichen Arbeit am Anfang. Das liegt daran, dass hier alles steht, was notwendig ist um die nachfolgenden Ausführungen der wissenschaftlichen Arbeit zu begreifen. Stellen Sie sich vor, ihre Großmutter müsste dazu in der Lage sein, ihre Arbeit grundlegend zu verstehen. Hier müssen Sie ihr alle Grundlagen erklären, die dazu notwendig sind.
 
-Zitieren sie in diesem Kapitel aus guten Fachbüchern!
+Zitieren Sie in diesem Kapitel aus guten Fachbüchern!
 
 ### 3 Stand der Forschung und Technik
 
@@ -153,9 +153,9 @@ In diesem Kapitel schreiben Sie, welche Hardware Sie verwenden, wie Sie diese ko
 
 ### 7 Firmware / Software
 
-In diesem Kapitel wird die konstruierte Hardware mit Code zum Leben erweckt. Ein Programmablaufplan/Strukturplan, sowie eine detaillierte Beschreibung der wichtigsten/interessantesten Stellen Ihres Codes sind in diesem Abschnitt Pflicht. Auch ihre Entwicklungswerkzeuge sollten Sie kurz erwähnen.
+In diesem Kapitel wird die konstruierte Hardware mit Code zum Leben erweckt. Ein Programmablaufplan/Strukturplan, sowie eine detaillierte Beschreibung der wichtigsten/interessantesten Stellen Ihres Codes sind in diesem Abschnitt Pflicht. Auch Ihre Entwicklungswerkzeuge sollten Sie kurz erwähnen.
 
-Als Firmware wird übrigens das bezeichnet, was eine Maschine zum arbeiten benötigt, womit der Benutzer typischer Weise aber eher nicht in Berührung kommt (Firmware des WLAN Routers). Software ist hingegen das, was auch direkt vom Benutzer verwendet (Firefox/Chrome/Edge Internetbrowser auf dem Computer).
+Als Firmware wird übrigens das bezeichnet, was eine Maschine zum Arbeiten benötigt, womit der Benutzer typischerweise aber eher nicht in Berührung kommt (Firmware des WLAN Routers). Software ist hingegen das, was auch direkt vom Benutzer verwendet wird (Firefox/Chrome/Edge Internetbrowser auf dem Computer).
 
 ### 8 Messungen / Modultest
 
@@ -163,19 +163,19 @@ Wissenschaft ist es immer nur dann, wenn man Erkenntnisgewinn hat. Daher ist ein
 
 ### 9 Diskussion
 
-In der Diskussion werden die Ergebnisse der Arbeit kurz zusammengefasst. Wissenschaftler, die sich ihre Arbeit ansehen, werden nach dem Titel und dem Abstract direkt die Diskussion lesen. Wenn auch die Diskussion vielversprechend aussieht, wird ihre Arbeit tatsächlich gelesen.
+In der Diskussion werden die Ergebnisse der Arbeit kurz zusammengefasst. Wissenschaftler, die sich Ihre Arbeit ansehen, werden nach dem Titel und dem Abstract direkt die Diskussion lesen. Wenn auch die Diskussion vielversprechend aussieht, wird Ihre Arbeit tatsächlich gelesen.
 
 #### 9.1 Fazit
 
-Hier fassen Sie Das Ergebnis Ihrer Arbeit kurz und prägnant zusammen. Im Gegensatz zum Abstract schauen Sie hier maßgeblich auf das Ergebnis. Im Abstract spielt die Zielstellung und der Prozess eine größere Rollen.
+Hier fassen Sie das Ergebnis Ihrer Arbeit kurz und prägnant zusammen. Im Gegensatz zum Abstract schauen Sie hier maßgeblich auf das Ergebnis. Im Abstract spielt die Zielstellung und der Prozess eine größere Rolle.
 
 #### 9.2 Fehler und Probleme
 
-Dieser Teil wird unsinniger Weise oft ausgelassen. Für nachfolgende Arbeiten ist es aber sehr wichtig zu sehen, welche Fehler und Probleme hat es während der Arbeit gegeben. So kann man verhindern, dass ein zweites Mal ein falscher Ansatz gewählt wird. Auch scheitern ist wissenschaftliches Arbeiten, solang das Scheitern gut dokumentiert und erklärt ist! Nehmen Sie sich Zeit für diesen Absatz.
+Dieser Teil wird unsinniger Weise oft ausgelassen. Für nachfolgende Arbeiten ist es aber sehr wichtig zu sehen, welche Fehler und Probleme hat es während der Arbeit gegeben. So kann man verhindern, dass ein zweites Mal ein falscher Ansatz gewählt wird. Auch scheitern ist wissenschaftliches Arbeiten, solang das Scheitern gut dokumentiert und erklärt ist! Nehmen Sie sich für diesen Absatz Zeit!
 
 #### 9.3 Ausblick
 
-Zum Abschluss ihrer Arbeit kommt der Ausblick. Überlegen Sie, welche Schritte als nächstes Folgen sollten. An welcher Stelle kann noch viel heraus geholt werden? Wo kann noch ein gutes Feature eingebaut werden? Auf welche Anwendungsgebiete lässt sich Ihre Entwicklung noch ausweiten? 
+Zum Abschluss Ihrer Arbeit kommt der Ausblick. Überlegen Sie, welche Schritte als nächstes Folgen sollten. An welcher Stelle kann noch viel herausgeholt werden? Wo kann noch ein gutes Feature eingebaut werden? Auf welche Anwendungsgebiete lässt sich Ihre Entwicklung noch ausweiten? 
 
 Der Ausblick behandelt die mögliche Zukunft und ist daher auch so zu schreiben: "könnte gemacht werden", "ist die Möglichkeit gegeben", ... 
 
@@ -183,7 +183,7 @@ Der Ausblick behandelt die mögliche Zukunft und ist daher auch so zu schreiben:
 
 Im Literaturverzeichnis wird alle Literatur (Bücher, Paper, Patente, Websites, Datenblätter, ...) angeführt, die für das Erstellen der wissenschaftlichen Arbeit notwendig war. Gute Textverarbeitungsprogramme können Literaturverzeichnisse automatisiert anlegen. 
 
-Bei der Verwaltung von Literatur können Programme wie JabRef oder Citavi helfen!
+Bei der Verwaltung von Literatur können Programme wie [JabRef](https://www.jabref.org/) oder [Citavi](https://www.citavi.com/de) helfen!
 
 #### Anhang
 
@@ -191,7 +191,7 @@ Im Anhang befinden sich alle Dokumente, die zu groß sind, um sie direkt in der 
 Zum Beispiel:
 
 - Schaltpläne
-- Boardlayouts
+- PCB Layouts
 - Programmablaufpläne
 - Zeichnungen von erstellten Konstruktionen
 
@@ -204,13 +204,13 @@ Zum Beispiel:
 
 
 
-## Was gehört auf den beiligenden Datenträger
+## Was gehört auf den beiliegenden Datenträger
 
 Als beiliegender Datenträger wird eine CD, eine SD-Karte oder ein USB-Stick bezeichnet, welcher wichtige Dokumente der Arbeit in digitaler Form enthält. Diese Daten sind sehr wichtig, um die Arbeit ggf. einfach und schnell fortführen zu können.
 
 - die Abschlussarbeit selbst 
     - als PDF
-- Schaltpläne und Boardlayouts 
+- Schaltpläne und PCB Layouts 
     - als Quelldaten und
     -  als PDF
 - Programmablaufpläne 
