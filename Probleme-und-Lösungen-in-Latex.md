@@ -1,16 +1,16 @@
 ## Dokumentenklasse
 
-* Als Dokumentenklasse empfielt sich `scrartcl`. Dabei handelt es sich um eine Dokumentenklasse für Paper, welche speziell für das Deutsche optimiert ist.
+* Als Dokumentenklasse empfiehlt sich `scrartcl`. Dabei handelt es sich um eine Dokumentenklasse für Paper, welche speziell für das Deutsche optimiert ist.
 * Einbindung im Dokumentenkopf: `\documentclass[12pt,a4paper,parskip=full+]{scrartcl}` 
     * 12pt - Schriftgröße
-    * a4paper - Papiergröße
+    * a4paper - Papiergröße A4
     * parskip=full+ - Ein kleiner Abstand nach jedem Absatz erhöht die schnelle Lesbarkeit.
 
 
 ## Absätze
 
 *  Latex erkennt Absätze und teilt sie automatisch auf die Seiten auf. Dazu müssen Absätze besonders gekennzeichnet werden.
-* `\par` - Ein Absatz wir immer mit `\par` oder einer Leerzeile abgeschlossen.
+* `\par` - Ein Absatz wird immer mit `\par` oder einer Leerzeile abgeschlossen.
 * `\\` - Ein Absatz wird nie(!) mit dem `\\` Operator abgeschlossen. Bei `\\` handelt es sich um einen nicht exakt definierter Operator, der in verschiedenen Umgebungen verschiedene Funktionen hat. Latex erkennt keinen Absatz!
 
 
@@ -52,14 +52,14 @@
 % Starte Bildgleitumgebung
     \centering                                                          % Gleitumgebung zentriert ausrichten
     \includegraphics[width=0.5*\linewidth](Pfad/zum/Bild.jpg}           % Bild aus Datei einfügen
-    \caption{Titel des Bilds}                                           % Titel des Bildes
+    \caption{Titel des Bilds}                                           % Titel des Bilds
    	{\footnotesize Bild: \glqq Ursprünglicher Bildtitel\grqq{} von Urheber (z.B. Jürgen Knopf) lizensiert unter Lizenz (z.B. CC-BY 2.0)}   % Quellenangabe
     \lable{pic:LinkZumBild}                                             % Link zum Bild \ref{pic:LinkZumBild}
 \end{figure}                                                            % Ende Tabellengleitumgebung
 ```
 
 * Wenn du dich für ein Bild entscheidest, musst du es auch erklären. Die einfache Nennung der abgebildeten Objekte reicht nicht aus.
-* Verwende einfache Bilder und Skizzen die die wichtigen Aspekte klar zur Geltung bringen.
+* Verwende einfache Bilder und Skizzen, die die wichtigen Aspekte klar zur Geltung bringen.
 
 
 ### Tabellen
@@ -89,7 +89,7 @@
 
 #### Quelltext einbetten
 
-Möchte man in Latex Quelltext einbetten kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
+Möchte man in Latex Quelltext einbetten, kann man die Listings Umgebung verwenden. Dazu muss das folgende Paket in der Präambel eingebunden werden.
 
 ```latex
 \documentclass[12pt,a4paper,parskip]{scrartcl}
@@ -113,7 +113,7 @@ int main()
 
 #### Quelltext Highlighting
 
-Möchte man den Quelltext auch mit Farbe highlighten, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Auserdem benötigt man zusätzlich das Paket `xcolor`.
+Möchte man den Quelltext auch mit Farbe optisch hervorheben, muss man einen eigenen Listing Style in der Präambel definieren und als Standard auswählen. Außerdem benötigt man zusätzlich das Paket `xcolor`.
 
 ```latex
 \documentclass[12pt,a4paper,parskip]{scrartcl}
@@ -135,7 +135,7 @@ Möchte man den Quelltext auch mit Farbe highlighten, muss man einen eigenen Lis
 	stringstyle=\color{codepurple},		% Zeichenketten
 	basicstyle=\ttfamily\footnotesize,	% Normale Schrift
 	breakatwhitespace=true,         	% Umbrechen an Leerzeichen?
-	breaklines=true,                 	% Umbrechen des Text?
+	breaklines=true,                 	% Umbrechen des Textes?
 	captionpos=b,                    	% Position der Beschriftung (b=bottom, t=top)
 	keepspaces=true,                 	% Leerzeichen behalten?
 	numbers=left,                    	% Seite der Zeilennummern (l=left, r=right)
@@ -169,7 +169,7 @@ int main()
 
 #### Caption soll "Quelltext" statt "Listing" anzeigen
 
-Um die Bezeichung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Quelltext" überschreiben. Das macht man am besten gleich nach dem einbinden des Listing Pakets.
+Um die Bezeichnung der Caption anzupassen, muss man in der Präambel lediglich `\lstlistingname` mit "Quelltext" überschreiben. Das macht man am besten gleich nach dem Einbinden des Listing Pakets.
 
 ```latex
 \usepackage{listings}			% Paket für das Einbinden von Code
@@ -190,8 +190,8 @@ $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 
 ## Schusterjungen und Hurenkinder
 
-* Schusterjungen wissen nicht wo sie hin gehen. -> Absätze die am Ende einer Seite mit nur einer Zeile anfangen.
-* Hurenkinder wissen nicht wo sie herkommen -> Absätze die am Anfang einer Seite mit einer Zeile enden.
+* Schusterjungen wissen nicht, wo sie hingehen. -> Absätze die am Ende einer Seite mit nur einer Zeile anfangen.
+* Hurenkinder wissen nicht, wo sie herkommen -> Absätze die am Anfang einer Seite mit einer Zeile enden.
 * Beides kann man in Latex mit folgender Zeile im Header unterdrücken
 
 ```latex
