@@ -2,7 +2,7 @@ In diesem Dokument sammle ich die häufigsten Fehler, die mir bei wissenschaftli
 
 ## Typische Fehler
 
-- Leider neigen viele Menschen zu sehr langen Sätzen. Dabei verliert sich gelegentlich der Sinn der Aussage oder man verliert den Leser. Die Themen, die wir in der Wissenschaft behandeln sind kompliziert genug. Daher sollte man so einfach wie möglich schreiben.
+- Leider neigen viele Menschen zu sehr langen Sätzen. Dabei verliert sich gelegentlich der Sinn der Aussage oder man verliert den Leser. Die Themen, die wir in der Wissenschaft behandeln, sind kompliziert genug. Daher sollte man so einfach wie möglich schreiben.
 - Bilder werden nicht mit einem Satz eingeleitet und darunter fest eingefügt. Stattdessen sollte man Latex das Setzen des Bilds überlassen und das Bild in einem Absatz erwähnen und beschreiben.
     - Bilderwähnungen gehören nicht in Klammern. Bilder sind wichtig und verdienen es vollständig in Sätze mit eingebaut zu werden.
 
