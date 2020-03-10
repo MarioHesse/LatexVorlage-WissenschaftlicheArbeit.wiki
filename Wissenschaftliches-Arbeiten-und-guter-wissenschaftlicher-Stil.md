@@ -36,7 +36,9 @@ In diesem Dokument sammle ich die häufigsten Fehler, die mir bei wissenschaftli
     - Ein Absatz steht immer für einen zusammengehörigen Gedanken. Daher sollte man nicht 1000 verschiedene Themen in einen Absatz zwängen und nicht in mehreren Absätzen ständig zwischen den immer selben Gedanken springen. Arbeite kausal und strukturiert!
 11. **Sei exakt**
     - Vermeide Füllwörter, nichts sagende Wörter, schwammige Begriffe und hohle Phrasen! 
-    - Bsp.: anscheinend, etwa, bestimmt, fast, gewiss, selbst, sogenannt, kurze Zeit, sehr genau, 
+        - Bsp.: anscheinend, etwa, bestimmt, fast, gewiss, selbst, sogenannt, kurze Zeit, sehr genau
+    - Verwende keine Rhetorische Fragen
+        - Sie erzeugen Emotionen, wirken oft reißerisch und lenken vom wesentlichen ab
 12. **Saubere Formeln**
     - Formeln und Rechenwege sollten so gestaltet sein, dass man auf Anhieb sieht, wie sie zustande gekommen sind. Auch Randbedingungen wie zum Beispiel `τ = RC` sollten sich in den Formeln und Rechenwegen wiederfinden.
 13. **Beispiele erfordern Belege**
