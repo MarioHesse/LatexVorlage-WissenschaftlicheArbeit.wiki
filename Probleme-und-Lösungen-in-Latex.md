@@ -51,7 +51,7 @@
 \begin{figre}[htbp]
 % Starte Bildgleitumgebung
     \centering                                                          % Gleitumgebung zentriert ausrichten
-    \includegraphics[width=0.5*\linewidth](Pfad/zum/Bild.jpg}           % Bild aus Datei einfügen
+    \includegraphics[width=0.5*\linewidth]{Pfad/zum/Bild.jpg}           % Bild aus Datei einfügen
     \caption{Titel des Bilds}                                           % Titel des Bilds
    	{\footnotesize Bild: \glqq Ursprünglicher Bildtitel\grqq{} von Urheber (z.B. Jürgen Knopf) lizensiert unter Lizenz (z.B. CC-BY 2.0)}   % Quellenangabe
     \lable{pic:LinkZumBild}                                             % Link zum Bild \ref{pic:LinkZumBild}
