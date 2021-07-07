@@ -203,4 +203,20 @@ $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 
 * Latex Dokumente können mit dem Programm pandoc in andere Formate übersetzt werden. Unterstützt werden Formate wie tex, docx, odt, xml, pptx, html, md, textil, epub und weitere.
 
+## Glossaries
+
+Aufrufen eines Glossareintrags
+```latex
+\gls{eintrag}
+```
+
+Aufrufen eines Glossareintrags im Plural
+```latex
+\glspl{eintrag}
+```
+
+Aufrufen eines Glossareintrags mit individuellem Text
+```latex
+\glsdisp{eintrag}{individueller Text}
+```
 
