@@ -220,3 +220,7 @@ Aufrufen eines Glossareintrags mit individuellem Text
 \glsdisp{eintrag}{individueller Text}
 ```
 
+Aufrufen eines Glossareintrags wie beim ersten Aufruf (voll ausgeschrieben)
+```latex
+\glsfirst{eintrag}
+```
