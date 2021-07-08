@@ -199,10 +199,6 @@ $$\hat U  = U_{0} \cdot  t_{ein} \cdot \sqrt{\dfrac{1}{LC}}$$
 ```
 
 
-## Export
-
-* Latex Dokumente können mit dem Programm pandoc in andere Formate übersetzt werden. Unterstützt werden Formate wie tex, docx, odt, xml, pptx, html, md, textil, epub und weitere.
-
 ## Glossaries
 
 Aufrufen eines Glossareintrags
@@ -225,7 +221,12 @@ Aufrufen eines Glossareintrags wie beim ersten Aufruf (voll ausgeschrieben)
 \glsfirst{eintrag}
 ```
 
-## Latex Dokumente Konvertieren
+
+## Export
+
+* Latex Dokumente können mit dem Programm pandoc in andere Formate übersetzt werden. Unterstützt werden Formate wie `tex`, `docx`, `odt`, `pptx`, `html`, `md`, `textil`, `epub` und weitere. Da `pandoc` nicht alle Latex Pakete unterstüzt, kann es sinnvoll sein, das Latex Dokument vorher mit einem Latex Tool in ein HTML oder E-Book Format zu konvertieren. Das Kommandozeilentool `tex4ebook` leistet dabei beispielsweise gute Dienste.
+
+### Export Beispiele
 
 Das Hauptdokument heißt immer `main.tex`
 
