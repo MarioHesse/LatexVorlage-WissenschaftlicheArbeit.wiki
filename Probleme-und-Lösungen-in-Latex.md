@@ -224,3 +224,31 @@ Aufrufen eines Glossareintrags wie beim ersten Aufruf (voll ausgeschrieben)
 ```latex
 \glsfirst{eintrag}
 ```
+
+## Latex Dokumente Konvertieren
+
+Das Hauptdokument heißt immer `main.tex`
+
+E-Book
+```bash
+tex4ebook main.tex
+```
+
+ODT
+```bash
+tex4ebook main.tex
+pandoc main.ebook -o main.odt
+```
+
+DOCX
+```bash
+tex4ebook main.tex
+pandoc main.ebook -o main.docx
+```
+
+
+### Auf der Konsole kompilieren
+
+```bash
+pdflatex main.tex && biber main.bcf && makeglossaries main.glo && pdflatex main.tex
+```
