@@ -246,26 +246,35 @@ pandoc *.html -o main.html
 #### ODT
 
 ```bash
-tex4ebook main.tex
-pandoc main.ebook -o main.odt
+tex4ebook main.tex && pandoc main.ebook -o main.odt
 ```
 oder 
 
 ```bash
-tex4ebook main.tex
-pandoc *.html -o main.odt
+tex4ebook main.tex && pandoc *.html -o main.odt
+```
+oder
+```bash
+pandoc main.tex --biblatex --citeproc --bibliography=bib/Literatur.bib  -o main.odt
 ```
 
 
 #### DOCX
 
 ```bash
-tex4ebook main.tex
-pandoc main.ebook -o main.docx
+tex4ebook main.tex && pandoc main.ebook -o main.docx
+```
+oder 
+```bash
+tex4ebook main.tex && pandoc *.html -o main.docx
+```
+oder 
+```bash
+pandoc main.tex --biblatex --citeproc --bibliography=bib/Literatur.bib  -o main.docx
 ```
 
 
-## Auf der Konsole kompilieren
+## Latex Dokumente direkt auf der Konsole kompilieren
 
 ```bash
 pdflatex main.tex && biber main.bcf && makeglossaries main.glo && pdflatex main.tex
