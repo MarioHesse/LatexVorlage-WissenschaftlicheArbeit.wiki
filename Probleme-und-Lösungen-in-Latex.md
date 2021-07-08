@@ -239,8 +239,7 @@ tex4ebook main.tex
 #### HTML
 
 ```bash
-tex4ebook main.tex
-pandoc *.html -o main.html
+tex4ebook main.tex && pandoc *.html -o main.html
 ```
 
 #### ODT
