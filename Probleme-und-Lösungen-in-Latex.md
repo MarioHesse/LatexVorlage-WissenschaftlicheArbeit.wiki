@@ -229,25 +229,42 @@ Aufrufen eines Glossareintrags wie beim ersten Aufruf (voll ausgeschrieben)
 
 Das Hauptdokument heißt immer `main.tex`
 
-E-Book
+#### E-Book
+
 ```bash
 tex4ebook main.tex
 ```
 
-ODT
+#### HTML
+
+```bash
+tex4ebook main.tex
+pandoc *.html -o main.html
+```
+
+#### ODT
+
 ```bash
 tex4ebook main.tex
 pandoc main.ebook -o main.odt
 ```
+oder 
 
-DOCX
+```bash
+tex4ebook main.tex
+pandoc *.html -o main.odt
+```
+
+
+#### DOCX
+
 ```bash
 tex4ebook main.tex
 pandoc main.ebook -o main.docx
 ```
 
 
-### Auf der Konsole kompilieren
+## Auf der Konsole kompilieren
 
 ```bash
 pdflatex main.tex && biber main.bcf && makeglossaries main.glo && pdflatex main.tex
