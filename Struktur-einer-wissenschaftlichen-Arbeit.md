@@ -1,5 +1,6 @@
 ## Typische Struktur (in der Elektrotechnik)
 
+* Deckblatt 
 * Aufgabenstellung
 * Sperrvermerk
 * Danksagung
@@ -25,6 +26,11 @@
     * 9.1 Fazit
     * 9.2 Fehler und Probleme
     * 9.3 Ausblick
+
+
+### Deckblatt
+
+Das Deckblatt einer wissenschaftlichen Arbeit enthält die wichtigen Kerndaten der Arbeit. Neben dem Titel der Arbeit, dem Namen des Prüflings und den Namen der Erst- und Zeitbetreuer gehört noch das Abgabedatum und der Name der Hochschule auf das Deckblatt. Typischerweise sind Deckblätter für wissenschaftliche Arbeiten vom Prüfungsamt klar definiert. 
 
 
 ### Aufgabenstellung
