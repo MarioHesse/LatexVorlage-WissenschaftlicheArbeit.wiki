@@ -20,7 +20,7 @@
 * 5 Konzept
 * 6 Hardware
 * 7 Firmware
-* 8 Modultest
+* 8 Messung / Modultest
 * 9 Diskussion
     * 9.1 Fazit
     * 9.2 Fehler und Probleme
