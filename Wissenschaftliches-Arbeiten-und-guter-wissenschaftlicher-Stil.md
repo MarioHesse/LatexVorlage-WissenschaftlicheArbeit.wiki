@@ -21,26 +21,27 @@ In diesem Dokument sammle ich die häufigsten Fehler, die mir bei wissenschaftli
 6. **Nutze das Glossar**
     - Spezielle Wörter und verschieden definierte Begriffe werden im Glossar festgelegt. 
     - Dadurch schafft man Eindeutigkeit in der Arbeit 
-6. **Abkürzungen ***müssen*** eingeführt werden**
+7. **Abkürzungen ***müssen*** eingeführt werden**
     - Abkürzungen müssen vorher im Text eingeführt werden und gehören außerdem ins Abkürzungsverzeichnis.
     - Das betrifft keine allgemeingültigen Abkürzungen, die man im Duden findet, wie: etc., u.a. ff., S., d.h., ...
     - Bsp.: Die elektromagnetische Verträglichkeit (EMV) lässt sich nicht durch die EMV, also sich selbst, erklären.
-7. **Keine Randbemerkungen, keine Fußnoten**
+8. **Keine Randbemerkungen, keine Fußnoten**
     - In naturwissenschaftlichen und technischen Arbeiten werden Randbemerkungen und Fußnoten nicht gern gesehen. Stattdessen sollte man sauber mit \cite{} zitieren.
-8. **Viele Bilder und Diagramme**
+9. **Viele Bilder und Diagramme**
     - Menschen können Bilder besonders gut verstehen, daher ist es sinnvoll möglichst viele *aussagekräftige* Bilder und Diagramme in einer Abschlussarbeit unterzubringen. Eine gute Abschlussarbeit kann man wie ein Bilderbuch durchblättern und dabei die wichtigsten Erkenntnisse der Arbeit erfassen.
-9. **Keine akausalen Beschreibungen**
+10. **Keine akausalen Beschreibungen**
     - ***NICHT***: Die Wäsche wurde getrocknet, weil sie zuvor gewaschen wurde. Das war nötig, weil sie verschmutzt war. Die Verschmutzung stammte von einem Fußballspiel.
     - ***SONDERN***: Wegen einem Fußballspiel war die Wäsche verschmutzt. Sie musste daher gewaschen und anschließend getrocknet werden.
-10. **Ein Absatz - ein Gedanke**
+11. **Ein Absatz - ein Gedanke**
     - Ein Absatz steht immer für einen zusammengehörigen Gedanken. Daher sollte man nicht 1000 verschiedene Themen in einen Absatz zwängen und nicht in mehreren Absätzen ständig zwischen den immer selben Gedanken springen. Arbeite kausal und strukturiert!
-11. **Sei exakt**
+12. **Sei exakt**
     - Vermeide Füllwörter, nichts sagende Wörter, schwammige Begriffe und hohle Phrasen! 
         - Bsp.: anscheinend, etwa, bestimmt, fast, gewiss, selbst, sogenannt, kurze Zeit, sehr genau
     - Verwende keine Rhetorische Fragen
         - Sie erzeugen Emotionen, wirken oft reißerisch und lenken vom wesentlichen ab
-12. **Saubere Formeln**
+13. **Saubere Formeln**
     - Formeln und Rechenwege sollten so gestaltet sein, dass man auf Anhieb sieht, wie sie zustande gekommen sind. Auch Randbedingungen wie zum Beispiel `τ = RC` sollten sich in den Formeln und Rechenwegen wiederfinden.
-13. **Beispiele erfordern Belege**
+14. **Beispiele erfordern Belege**
     - Beispiele sind besonders wirkungsvoll, wenn man für jedes Beispiel eine eigene Quelle vorweisen kann. (außerdem kann man so schnell viel gute Literatur in die Arbeit bekommen)
-
+15. **Keine Wertungen, außer in der Diskussion**
+    - Eine wissenschaftliche Arbeit ist ein deskriptives Dokument. Sie beschreibt was ist und wertet dabei nicht. Vermeide daher Worte wie: *glücklicherweise, leider, fantastisch, genial, katastrophal, sensationell, bemerkenswert, ...*
