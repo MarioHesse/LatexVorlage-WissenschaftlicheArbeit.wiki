@@ -15,43 +15,12 @@
     * 1.2 Beschreibung der Ausgangssituation - Welche Situation habe ich an der Arbeitsstelle vorgefunden? Welche Dinge stehen mir zur Verfügung
     * 1.3 Zielstellung
 * 2 Grundlagen
-    * 2.1 Plasma
-    * 2.2 Pulsweitenmodulation und Burst
-    * 2.3 Bustechnik
-    * 2.4 Elektromagnetische Verträglichkeit
 * 3 Stand der Technik
-    * 3.1 Plasma in Technik und Industrie
-    * 3.2 Aktuelle plasmatechnologische Forschungsprojekte
-    * 3.3 Konkurrenzprodukte
 * 4 Recherche
-    * 4.1 Vorhandene Hardware
-    * 4.2 Entwicklungsstand des Plascade Systems
-    * 4.3 Marktüberblick zu Industriebusschnittstellen
-    * 4.4 Eingrenzung der Industriebusschnittstellen
-    * 4.5 Leiterplattenbusse an STM32 Mikrocontrollern
 * 5 Konzept
-    * 5.1 Konzepte für die äußere Schnittstelle
-    * 5.2 Auswahl eines Konzepts für die äußere Schnittstelle
-    * 5.3 Aufgabenverteilung der Elektronik im Plascade System
-    * 5.4 Konzepte für die interne Kommunikation
-    * 5.5 Auswahl eines Konzepts für die interne Kommunikation
-    * 5.6 Ein Bussystem für die interne Kommunikation
 * 6 Hardware
-    * 6.1 Kommunikationsplatine
-    * 6.2 Steuerplatine
-    * 6.3 Busplatine
-    * 6.4 Adapterplatine (optisch-elektrisch)
-    * 6.5 Leistungsplatine
 * 7 Firmware
-    * 7.1 Entwicklungswerkzeuge
-    * 7.2 Kommunikationsplatine
-    * 7.3 Steuerplatine
 * 8 Modultest
-    * 8.1 Test der Kommunikationsplatine
-    * 8.2 Test der Steuerplatine
-    * 8.3 Test der Busplatine
-    * 8.4 Test der Adapterplatine (optisch-elektrisch)
-    * 8.5 Der Prototyp eines Plascade Moduls
 * 9 Diskussion
     * 9.1 Fazit
     * 9.2 Fehler und Probleme
