@@ -12,8 +12,8 @@
 * Abkürzungsverzeichnis
 * Symbolverzeichnis
 * 1 Einleitung
-    * 1.1 Motivation - Warum ist diese Arbeit notwendig? Welches Problem besteht?
-    * 1.2 Beschreibung der Ausgangssituation - Welche Situation habe ich an der Arbeitsstelle vorgefunden? Welche Dinge stehen mir zur Verfügung
+    * 1.1 Motivation
+    * 1.2 Beschreibung der Ausgangssituation
     * 1.3 Zielstellung
 * 2 Grundlagen
 * 3 Stand der Technik
@@ -108,11 +108,11 @@ Zitieren Sie in diesem Kapitel aus guten Fachbüchern!
 
 ### 3 Stand der Forschung und Technik
 
-In diesem Kapitel sollen Sie zeigen, dass sie wissen, wo Technik und Forschung aktuell gerade stehen. Dazu analysieren Sie aktuelle Paper und Patente nach den Technologien, die Sie verwenden und/oder entwickeln wollen.
+In diesem Kapitel sollen Sie zeigen, dass sie wissen, wo Technik und Forschung aktuell stehen. Dazu analysieren Sie aktuelle Paper und Patente nach den Technologien, die Sie verwenden und/oder entwickeln wollen.
 
 Außerdem können Sie an dieser Stelle den Markt nach Produkten in diesem Bereich durchsuchen und zum Vergleich heranziehen. Dazu sind leider oft nur Onlinequellen verfügbar.
 
-Zitieren Sie in diesem Kapitel aus möglichst viel aus aktuellen Papern und Patenten. Die neusten auf dem Markt verfügbaren Geräte müssen Sie hier leider oft als Online Zitat angeben. Vermeiden Sie Onlinezitate sonst so gut es geht!
+Zitieren Sie in diesem Kapitel aus möglichst viel aus aktuellen Papern und Patenten. Die neusten auf dem Markt verfügbaren Geräte müssen Sie hier leider oft als Online-Zitat angeben. Vermeiden Sie Online-Zitate sonst so gut es geht!
 
 ### 4 Recherche (Optional)
 
@@ -122,11 +122,11 @@ Sie können ein separates Kapitel schreiben, in dem Sie transparent machen, nach
 
 Basierend auf ihren Recherchen können Sie ein Konzept erstellen, welches die Lösung ihres Problems vorzeichnet. Darin sollte auf Skizzen Ebene klar die Struktur ihrer ihr Lösung zum Vorschein kommen.
 
-### 6 Hardware
+### 6 Hardware (optional)
 
-In diesem Kapitel schreiben Sie, welche Hardware Sie verwenden, wie Sie diese konstruiert und zusammengebaut haben. In diesem Kapitel können Sie bereits auf Probleme und Fehler bei der Arbeit mit ihrer Hardware eingehen.
+In diesem Kapitel schreiben Sie, welche Hardware Sie verwenden, wie Sie diese konstruiert und zusammengefügt haben. Hier können Sie bereits auf Probleme und Fehler bei der Arbeit mit ihrer Hardware eingehen.
 
-### 7 Firmware / Software
+### 7 Firmware / Software (optional)
 
 In diesem Kapitel wird die konstruierte Hardware mit Code zum Leben erweckt. Ein Programmablaufplan/Strukturplan, sowie eine detaillierte Beschreibung der wichtigsten/interessantesten Stellen Ihres Codes sind in diesem Abschnitt Pflicht. Auch Ihre Entwicklungswerkzeuge sollten Sie kurz erwähnen.
 
@@ -134,11 +134,11 @@ Als Firmware wird übrigens das bezeichnet, was eine Maschine zum Arbeiten benö
 
 ### 8 Messungen / Modultest
 
-Wissenschaft ist es immer nur dann, wenn man Erkenntnisgewinn hat. Daher ist eine wissenschaftliche Arbeit nur dann wissenschaftlich, wenn man irgendetwas misst. Typischerweise misst man, ob die konstruierte Maschine so funktioniert, wie erwartet. Funktionstests und Messungen jeglicher Art sind das Herzstück Ihrer Arbeit. Zeigen Sie, was Ihre Entwicklung kann!
+Wissenschaft ist es immer nur dann, wenn es Erkenntnisgewinn gibt. Daher ist eine wissenschaftliche Arbeit nur dann wissenschaftlich, wenn etwas gemessen wird. Typischerweise misst man, ob die konstruierte Maschine so funktioniert, wie erwartet. Funktionstests und Messungen jeglicher Art sind das Herzstück Ihrer Arbeit. Zeigen Sie, was Ihre Entwicklung kann!
 
 ### 9 Diskussion
 
-In der Diskussion werden die Ergebnisse der Arbeit kurz zusammengefasst. Wissenschaftler, die sich Ihre Arbeit ansehen, werden nach dem Titel und dem Abstract direkt die Diskussion lesen. Wenn auch die Diskussion vielversprechend aussieht, wird Ihre Arbeit tatsächlich gelesen.
+In der Diskussion werden die Ergebnisse der Arbeit kurz zusammengefasst. Wissenschaftler:innen, die sich Ihre Arbeit ansehen, werden nach dem Titel und dem Abstract direkt die Diskussion lesen. Wenn auch die Diskussion vielversprechend aussieht, wird Ihre Arbeit tatsächlich genauer betrachtet.
 
 #### 9.1 Fazit
 
