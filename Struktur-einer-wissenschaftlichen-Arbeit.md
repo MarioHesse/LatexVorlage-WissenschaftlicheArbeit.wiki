@@ -181,7 +181,7 @@ Der Ausblick behandelt die mögliche Zukunft und ist daher auch so zu schreiben:
 
 #### Literaturverzeichnis
 
-Im Literaturverzeichnis wird alle Literatur (Bücher, Paper, Patente, Websites, Datenblätter, ...) angeführt, die für das Erstellen der wissenschaftlichen Arbeit notwendig war. Gute Textverarbeitungsprogramme können Literaturverzeichnisse automatisiert anlegen. 
+Im Literaturverzeichnis wird alle Literatur (Bücher, Paper, Patente, Websites, Datenblätter, ...) angeführt, die für das Erstellen der wissenschaftlichen Arbeit notwendig war. Insbesondere eindeutige Identifier wie die ISBN eines Buchs oder die DOI eines wissenschaftlichen Artikels sollten nicht fehlen, da man durch diese Daten die genannte Quelle sehr schnell finden kann. Gute Textverarbeitungsprogramme können Literaturverzeichnisse automatisiert anlegen. 
 
 Bei der Verwaltung von Literatur können Programme wie [JabRef](https://www.jabref.org/) oder [Citavi](https://www.citavi.com/de) helfen!
 
